@@ -13,10 +13,11 @@
 
 
 ##### with-charset
-- ``auto(default)`` use `class LocaleCharSetDecoder`
-- ``utf-8``         use `class UTF8CharsetDecoder`
-- ``iso-8859-1``    use `class ISOLatinCharsetDecoder`
-- ``usascii`        use `class USASCIICharsetDecoder`
+see src/main/cpp/charsetdecoder.cpp
+- ``auto(default)`` use `class LocaleCharSetDecoder/Encoder`
+- ``utf-8``         use `class UTF8CharsetDecoder/Encoder`
+- ``iso-8859-1``    use `class ISOLatinCharsetDecoder/Encoder`
+- ``usascii`        use `class USASCIICharsetDecoder/Encoder`
 
 
 
