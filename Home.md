@@ -13,7 +13,7 @@
 
 
 ##### with-charset
-see src/main/cpp/charsetdecoder.cpp
+see [CharsetDecoder::createDefaultDecoder()](https://github.com/osamu0329nakamura/log4cxx/blob/master/src/main/cpp/charsetdecoder.cpp#L420)
 - ``auto(default)`` use `class LocaleCharSetDecoder/Encoder`
 - ``utf-8``         use `class UTF8CharsetDecoder/Encoder`
 - ``iso-8859-1``    use `class ISOLatinCharsetDecoder/Encoder`
