@@ -1,7 +1,12 @@
 ##### with-logchar
-- `utf-8(default)`
-- `wchar_t`
-- `unichar`
+``log4cxx:logchar`` の typedef を切り返る。
+
+- `utf-8(default)` `std::string`
+- `wchar_t`        `std::wstring`
+- `unichar`        `std::basic_string<unsigned short>`
+
+LOG4CXX_STR(x) は wchar_t なら、 L##x になる。
+つまり、LOG4CXX_STR("hoge") は L"hoge" に変換される。
 
 ### character API
 
