@@ -1,3 +1,4 @@
+```
 DECLARE_ABSTRACT_LOG4CXX_OBJECT(Xxxx)
 
 public:
@@ -11,4 +12,4 @@ class:
 virtual const helpers::Class& getClass();
 static const helpers::Class& getStaticClass();
 static const log4cxx::helpers::ClassRegistration& registerClass();
-
+```
