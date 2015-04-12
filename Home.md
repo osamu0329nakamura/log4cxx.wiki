@@ -1,5 +1,7 @@
 [[object]]
 
+[[ビルド]]
+
 ##### with-logchar
 ``log4cxx:logchar`` の typedef を切り返る。
 
